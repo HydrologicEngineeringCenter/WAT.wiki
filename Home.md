@@ -1,5 +1,5 @@
+The Hydrologic Engineering Center's Watershed Analysis Tool facilitates the evaluation of water resources projects using a systems based approach. It supports evaluation of deterministic historic or hypothetical events by linking together water resources software using a plugin architecture. HEC-WAT has a Flood Risk Analysis (FRA) computation option which facilitates the random generation of hypothetical events to evaluate project performance through a Monte Carlo Analysis approach.
 
-A public facing project board for HEC-WAT. Users can add items to the backlog to alert the HEC-WAT team of bugs or enhancements. To guide users in making enhancement suggestions the mission vision and goals are provided below:
 
 # Mission
 
